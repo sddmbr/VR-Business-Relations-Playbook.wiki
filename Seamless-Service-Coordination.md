@@ -1,0 +1,4 @@
+### Seamless Service Coordination                                                                                                                                   
+**Internal Communication is Key:** Implement regular meetings between the business relations team and VR counselors. Use a shared CRM (Customer Relationship Management) tool to track contacts, openings, and referrals.                                                                                                     
+**The “Pre-Match” Meeting:** Before a client is presented to a business, the specialist and counselor should meet to align on company culture and client strengths.                                                                                                                                                        
+**Post-Placement Follow-Up:** Follow-up with the business at 30, 60, and 90 days to check on their satisfaction, not just the client’s progress.
