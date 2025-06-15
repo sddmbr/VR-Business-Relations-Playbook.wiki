@@ -1,4 +1,4 @@
-This playbook is grounded in the principles of ethical AI and modern business engagement, inspired by the work of the **Ethical AI in Vocational Rehabilitation ** consortium. Our core tenets are:
+This playbook is grounded in the principles of ethical AI and modern business engagement, inspired by the work of the ******Ethical AI in Vocational Rehabilitation ****** consortium. Our core tenets are:
 
 **Ethical AI and Technology Use:** Leveraging technology to expand opportunities while ensuring fairness, transparency, and accessibility. This includes auditing tools for bias and maintaining a “human-in-the-loop” approach where VR professionals guide technology, not the other way around.
 
